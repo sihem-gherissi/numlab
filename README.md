@@ -26,3 +26,23 @@ python3.12 -m venv .venv
 cd backend
 ../.venv/bin/python -m pytest
 ../.venv/bin/ruff check .
+```
+
+### Frontend (React + TypeScript + Vite)
+
+From the repository root:
+
+```bash
+cd frontend
+npm install
+npm run dev
+npm run build
+```
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## License
+
+MIT License. See [LICENSE](LICENSE).
